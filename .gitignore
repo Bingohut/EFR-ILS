@@ -1,0 +1,26 @@
+# CMake and compiler output
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/CTestTestfile.cmake
+/Testing/
+/cmake_install.cmake
+/Makefile
+*.exe
+*.obj
+*.o
+*.a
+
+# Local runs
+/solution.txt
+/output*/
+*.log
+
+# Editors and Python
+/.vs/
+/.vscode/
+/.idea/
+__pycache__/
+*.pyc
